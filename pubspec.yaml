@@ -8,9 +8,11 @@ environment:
 
 dependencies:
   flutter:
-  cupertino_icons: ^1.0.6
-  provider: ^6.0.5
-  flutter_svg: ^2.0.9
+    sdk: flutter
+cupertino_icons: ^1.0.6
+provider: ^6.0.5
+flutter_svg: ^2.0.9
+
 
 dev_dependencies:
   flutter_test:
